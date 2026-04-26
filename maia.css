@@ -1,0 +1,28 @@
+body{
+font-family: Arial;
+background:#333;
+color:white;
+text-align:center;
+}
+
+h1{
+color:gold;
+}
+
+img{
+width:200px;
+border-radius:10px;
+}
+
+.artista, .filme{
+display:inline-block;
+margin:15px;
+}
+
+.jogador{
+width:250px;
+}
+
+.livro{
+width:180px;
+}
